@@ -1,0 +1,7 @@
+REPORTE DE AUDITORÍA — 2026-02-22 23:53:47.468472
+==================================================
+Registros extraídos del API : 10
+Registros en base de datos  : 10
+Diferencia                  : 0
+IDs faltantes en DB         : Ninguno
+Integridad                  : OK
