@@ -38,8 +38,8 @@ Jennifer_lopez/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/Jenn0407/Ingesti-nDatosAPI.git
-cd Jennifer_lopez
+git clone https://github.com/JennLopezDv/IngestionDatosApi.git
+
 ```
 
 ### 2. Instalar dependencias
